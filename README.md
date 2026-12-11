@@ -1,16 +1,25 @@
-## Hi there 👋
+# Finch Technology Solutions
 
-<!--
-**finchtechnology/finchtechnology** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+We help small and midsize businesses get their cloud
+infrastructure into code: reviewed, repeatable, and secure.
 
-Here are some ideas to get you started:
+**What we do:** Infrastructure as code and cloud automation
+on AWS and Azure, delivered as fixed-scope projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Reference implementations (coming soon)
+
+Built in a sandbox to show how we work.
+
+1. **Cloud Health Check**: find what's in code, what was
+   built by hand, and what's risky
+2. **ClickOps to Code**: import console-built infrastructure
+   into Terraform, with drift detection
+3. **Modules and Pipelines**: tested modules, plan on PR,
+   approval-gated apply, no stored secrets
+4. **Auto-remediation**: event-driven fixes for common
+   misconfigurations
+
+## Work with us
+
+Start with a Health Check: [finchtechsolutions.com](https://finchtechsolutions.com)
+Email: contact@finchtechsolutions.com
