@@ -12,6 +12,12 @@ Built in a sandbox to show how we work.
 
 **Available now**
 
+- **ClickOps to Code**: console-built AWS and Azure infrastructure
+  imported into Terraform without rebuilding, findings fixed in
+  code, and drift detection that opens an issue
+  - [clickops-to-terraform](https://github.com/finchtechnology/clickops-to-terraform):
+    the messy starting point, the raw import, the refactored
+    code, and the findings
 - **Modules and Pipelines**: tested modules, plan on PR,
   approval-gated apply, no stored secrets
   - [terraform-modules-aws-azure](https://github.com/finchtechnology/terraform-modules-aws-azure):
@@ -25,8 +31,6 @@ Built in a sandbox to show how we work.
 
 - **Cloud Health Check**: find what's in code, what was
   built by hand, and what's risky
-- **ClickOps to Code**: import console-built infrastructure
-  into Terraform, with drift detection
 - **Auto-remediation**: event-driven fixes for common
   misconfigurations
 
