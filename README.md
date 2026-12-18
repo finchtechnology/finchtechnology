@@ -12,6 +12,12 @@ Built in a sandbox to show how we work.
 
 **Available now**
 
+- **Cloud Health Check and Auto-remediation**: a read-only scan
+  of what's in code, what was built by hand, and what's risky,
+  plus event-driven fixes for common misconfigurations
+  - [cloud-health-check](https://github.com/finchtechnology/cloud-health-check):
+    the scanner, the AWS and Azure remediation functions, and
+    real before-and-after reports
 - **ClickOps to Code**: console-built AWS and Azure infrastructure
   imported into Terraform without rebuilding, findings fixed in
   code, and drift detection that opens an issue
@@ -26,13 +32,6 @@ Built in a sandbox to show how we work.
   - [infra-pipelines](https://github.com/finchtechnology/infra-pipelines):
     reusable GitHub Actions workflows that plan on every pull
     request and apply after approval, signing in with OIDC
-
-**Coming soon**
-
-- **Cloud Health Check**: find what's in code, what was
-  built by hand, and what's risky
-- **Auto-remediation**: event-driven fixes for common
-  misconfigurations
 
 ## Work with us
 
